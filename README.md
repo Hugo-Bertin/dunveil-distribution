@@ -1,19 +1,19 @@
 # Dunveil Launcher · Poudlard RP
 
-[Télécharger Dunveil Launcher 0.3.0 pour Windows x64](https://github.com/Hugo-Bertin/dunveil-distribution/releases/download/v0.3.0/Dunveil-Launcher-Setup-0.3.0.exe)
+[Télécharger Dunveil Launcher 0.3.1 pour Windows x64](https://github.com/Hugo-Bertin/dunveil-distribution/releases/download/v0.3.1/Dunveil-Launcher-Setup-0.3.1.exe)
 
 ## Première installation
 
-1. Dans Modrinth App sur Windows, créez un profil **Minecraft Java 1.21.1** avec **NeoForge 21.1.268**, puis lancez-le une fois jusqu’au menu du jeu et fermez-le. Cette étape fournit à Dunveil les fichiers de jeu nécessaires. Java 21 doit être disponible sur le PC ou dans Modrinth.
-2. Installez Dunveil avec le fichier `Dunveil-Launcher-Setup-0.3.0.exe`. L’installateur Windows n’est pas signé. Les fichiers `latest.yml` et `.blockmap` sont destinés aux mises à jour automatiques.
-3. Ouvrez **8 mods Dunveil** puis **Vérifier et réparer**. Le launcher prépare son propre dossier de jeu à partir du cache local. Gardez le profil Modrinth pour les réparations.
-4. Cliquez sur **Connexion Microsoft** pour vous identifier dans le navigateur avec un compte possédant Minecraft Java. Le bouton **Jouer** ouvre le menu du jeu. L’adresse du serveur RP n’est pas préconfigurée.
+1. Installez `Dunveil-Launcher-Setup-0.3.1.exe` sur Windows 10 ou 11 x64 à jour. L’installateur Windows n’est pas signé. Les fichiers `latest.yml` et `.blockmap` servent aux mises à jour automatiques.
+2. Cliquez sur **Connexion Microsoft** et suivez les instructions du navigateur. Il faut un compte possédant Minecraft Java. Le visage du skin Minecraft apparaît à côté du pseudo lorsqu’il est disponible.
+3. Cliquez sur **Jouer**. Dunveil installe Java 21 dans son propre dossier, télécharge Minecraft 1.21.1 et prépare NeoForge 21.1.268. Laissez le launcher ouvert et connecté à Internet pendant cette étape. Aucun autre launcher n’est requis.
+4. Le jeu s’ouvre sur le menu Minecraft. L’adresse du serveur RP n’est pas préconfigurée.
+
+Si le téléchargement est interrompu, relancez **Jouer**. Dunveil réutilise les fichiers déjà vérifiés. Pour contrôler toute l’installation, cliquez sur **8 mods Dunveil** puis **Vérifier et réparer**.
 
 ## Mise à jour
 
-La version installée de Dunveil Launcher 0.2.1 recherche la mise à jour à l’ouverture. Fermez Minecraft pour que le launcher puisse redémarrer. Si vous utilisiez uniquement **Dunveil Aperçu**, installez cette version officielle une première fois. Les versions suivantes seront recherchées automatiquement au démarrage.
-
-L’ancienne sélection BUILD et DEV est remplacée par une instance Poudlard RP distincte. Les anciens mondes et les comptes de Modrinth ne sont pas importés. La nouvelle instance utilise le même dossier que l’aperçu 0.3.0, accessible depuis **Réglages**.
+Fermez le jeu puis relancez Dunveil Launcher. Les versions officielles installées recherchent la mise à jour à l’ouverture. La mise à jour conserve votre instance 0.3.0, les réglages et le vestiaire. Si vous utilisiez uniquement **Dunveil Aperçu**, installez cette version officielle une première fois.
 
 ## Contenu
 
