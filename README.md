@@ -1,26 +1,35 @@
-﻿# Dunveil Launcher
+# Dunveil Launcher · Poudlard RP
 
-Le launcher Windows de l’académie de magie Dunveil, pour l’équipe de construction et de développement.
+[Télécharger Dunveil Launcher 0.3.0 pour Windows x64](https://github.com/Hugo-Bertin/dunveil-distribution/releases/download/v0.3.0/Dunveil-Launcher-Setup-0.3.0.exe)
 
-## Installation
+## Première installation
 
-[Télécharger la dernière version](https://github.com/Hugo-Bertin/dunveil-distribution/releases/latest), puis ouvrir le fichier **Dunveil-Launcher-Setup**. Le launcher installe Java 21, Minecraft 1.21.1, Fabric, les mods et le resource pack nécessaires. Les mises à jour suivantes sont proposées automatiquement.
+1. Dans Modrinth App sur Windows, créez un profil **Minecraft Java 1.21.1** avec **NeoForge 21.1.268**, puis lancez-le une fois jusqu’au menu du jeu et fermez-le. Cette étape fournit à Dunveil les fichiers de jeu nécessaires. Java 21 doit être disponible sur le PC ou dans Modrinth.
+2. Installez Dunveil avec le fichier `Dunveil-Launcher-Setup-0.3.0.exe`. L’installateur Windows n’est pas signé. Les fichiers `latest.yml` et `.blockmap` sont destinés aux mises à jour automatiques.
+3. Ouvrez **8 mods Dunveil** puis **Vérifier et réparer**. Le launcher prépare son propre dossier de jeu à partir du cache local. Gardez le profil Modrinth pour les réparations.
+4. Cliquez sur **Connexion Microsoft** pour vous identifier dans le navigateur avec un compte possédant Minecraft Java. Le bouton **Jouer** ouvre le menu du jeu. L’adresse du serveur RP n’est pas préconfigurée.
 
-Un compte possédant **Minecraft Java Edition** est nécessaire. La connexion passe par la page officielle Microsoft. L’application Microsoft dédiée à Dunveil a reçu son autorisation d’accès aux API Minecraft le 30 septembre 2026.
+## Mise à jour
 
-## Profils
+La version installée de Dunveil Launcher 0.2.1 recherche la mise à jour à l’ouverture. Fermez Minecraft pour que le launcher puisse redémarrer. Si vous utilisiez uniquement **Dunveil Aperçu**, installez cette version officielle une première fois. Les versions suivantes seront recherchées automatiquement au démarrage.
 
-- **BUILD** : `build.dunveil.fr`, avec les outils de construction de l’équipe.
-- **DEV** : `dev.dunveil.fr:25566`, avec les mods Dunveil, leurs dépendances et le resource pack. L’accès est actuellement réservé au propriétaire ; le serveur applique aussi sa whitelist.
+L’ancienne sélection BUILD et DEV est remplacée par une instance Poudlard RP distincte. Les anciens mondes et les comptes de Modrinth ne sont pas importés. La nouvelle instance utilise le même dossier que l’aperçu 0.3.0, accessible depuis **Réglages**.
 
-Les instances et les mises à jour des deux profils sont séparées. Les mods tiers sont téléchargés depuis leurs sources officielles Modrinth lorsque disponibles, puis vérifiés par empreinte SHA-256.
+## Contenu
 
-## Skins Dunveil
+Les huit mods sont inclus dans l’installateur. Aucun pack de ressources externe à ajouter.
 
-Le launcher permet d’appliquer un skin PNG 64×64 ou 128×128, avec le modèle Steve ou Alex. Ces skins sont propres à Dunveil : ils ne remplacent pas le skin officiel du compte sur les autres serveurs.
+| Mod | Version |
+| --- | --- |
+| Ambiances | 1.0.15 |
+| Architecture | 1.0.9 |
+| Cheminette | 1.3.1 |
+| Choixpeau | 1.3.2 |
+| Grimoire | 1.2.1 |
+| Registre | 2.4.1 |
+| Sortilèges | 1.1.2 |
+| Vie scolaire | 2.2.1 |
 
-Les sessions du launcher sont chiffrées localement avec le stockage sécurisé du système. Le service HTTPS de skins Dunveil reçoit temporairement le jeton Minecraft pour vérifier l’identité du joueur auprès de Mojang ; il ne conserve pas ce jeton. Il ne reçoit ni mot de passe Microsoft ni jeton de renouvellement Microsoft. Les textures de skins appliquées sont publiques pour permettre leur affichage aux autres joueurs.
-
-Les sources sont conservées dans un dépôt privé. Ce dépôt public contient uniquement les fichiers distribuables et les informations de téléchargement. Les versions macOS et Linux sont prévues ultérieurement.
+Le vestiaire 3D accepte les PNG 64 × 64 et 128 × 128 avec les silhouettes Steve et Alex. Les tenues importées restent locales et ne changent pas le skin en jeu. La session Microsoft est chiffrée sur le PC.
 
 Projet communautaire indépendant, non officiel et non affilié à Mojang ou Microsoft. L’autorisation d’accès aux API ne constitue pas une approbation du projet.
